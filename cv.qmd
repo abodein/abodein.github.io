@@ -3,7 +3,7 @@ title: "Curriculum Vitae"
 ---
 
 ::::: {.cv-section .cv-exp}
-## 💼 Experience
+## Experience
 
 ### Current Position
 
@@ -73,7 +73,7 @@ title: "Curriculum Vitae"
 :::::
 
 ::::: {.cv-section .cv-edu}
-## 🎓 Education
+## Education
 
 ::: cv-entry
 **Ph.D. in Molecular Medicine**  <br> *Université Laval, Québec, Canada* [*2017 - 2021*]{.cvdate}
@@ -95,13 +95,13 @@ title: "Curriculum Vitae"
 :::::
 
 ::::: {.cv-section .cv-pub}
-## 📚 Publications and Scientific Contributions
+## Publications and Scientific Contributions
 
 [See my publications](publications.html)
 :::::
 
 ::::: {.cv-section .cv-skill}
-## 🛠 Competences
+## Competences
 
 ### Languages 
 
@@ -120,9 +120,9 @@ title: "Curriculum Vitae"
 :::::
 
 ::::: {.cv-section .cv-other}
-## ⚽️ Other interests
+## Other interests
 
-*  Running 👟: Seasoned marathoner (Best time: [2h57'](https://sportstats.one/fr/profile/235419))
+*  Running: Seasoned marathoner (Best time: [2h57'](https://sportstats.one/fr/profile/235419))
 *  Other sports:  cycling, swimming, hiking
 *  Music:  Trumpet player for over 15 years.
 :::::

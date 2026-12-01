@@ -5,7 +5,7 @@ title: "Teaching"
 Course material I develop and teach, openly available (content under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 ::::: {.cv-section .cv-edu}
-## 🎓 Université Laval
+## Université Laval
 
 ::: cv-entry
 **Introduction to Bioinformatics** --- [BIF-7900](https://www.ulaval.ca/etudes/cours/bif-7900-bio-informatique-i) <br> *Graduate course, in French* [*Autumn 2026*]{.cvdate}
