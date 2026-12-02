@@ -119,6 +119,13 @@ if (!is.null(sch)) {
     i <- match(norm_title(t), keys)
     if (is.na(i)) { message("  pas de correspondance Scholar : ", t); next }
     h <- tryCatch(get_article_cite_history(scholar_id, sch$pubs$pubid[i]), error = function(e) NULL)
+    old_hist <- old_pubs[[doi]]$scholar$history
+    # Scholar renvoie parfois un historique vide (blocage) : garder l'ancien plutôt que l'effacer.
+    if ((is.null(h) || nrow(h) == 0) && length(old_hist)) {
+      message("  historique Scholar vide, ancien conservé : ", doi)
+      h <- data.frame(year  = vapply(old_hist, `[[`, numeric(1), "year"),
+                      cites = vapply(old_hist, `[[`, numeric(1), "cites"))
+    }
     pubs[[doi]]$scholar <- list(
       pubid   = sch$pubs$pubid[i],
       cites   = sch$pubs$cites[i],

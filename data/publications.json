@@ -1,7 +1,7 @@
 {
-  "updated": "2026-10-09",
+  "updated": "2026-12-02",
   "profile": {
-    "total_cites": 1268,
+    "total_cites": 1349,
     "h_index": 10,
     "i10_index": 10,
     "history": [
@@ -15,23 +15,23 @@
       },
       {
         "year": 2022,
-        "cites": 123
+        "cites": 124
       },
       {
         "year": 2023,
-        "cites": 179
+        "cites": 181
       },
       {
         "year": 2024,
-        "cites": 241
+        "cites": 242
       },
       {
         "year": 2025,
-        "cites": 340
+        "cites": 342
       },
       {
         "year": 2026,
-        "cites": 337
+        "cites": 410
       }
     ],
     "url": "https://scholar.google.com/citations?user=p-N6-8YAAAAJ"
@@ -44,7 +44,7 @@
       "bibtex": "@article{Mangnier_2025,\n  title={A systematic benchmark of integrative strategies for microbiome-metabolome data},\n  volume={8},\n  ISSN={2399-3642},\n  url={http://dx.doi.org/10.1038/s42003-025-08515-9},\n  DOI={10.1038/s42003-025-08515-9},\n  number={1},\n  journal={Communications Biology},\n  publisher={Springer Science and Business Media LLC},\n  author={Mangnier, Loïc and Bodein, Antoine and Mariaz, Margaux and Mathieu, Alban and Scott-Boyer, Marie-Pier and Vashist, Neerja and Bramble, Matthew S. and Droit, Arnaud},\n  year={2025},\n  month=July\n}",
       "scholar": {
         "pubid": "0EnyYjriUFMC",
-        "cites": 19,
+        "cites": 26,
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=p-N6-8YAAAAJ&citation_for_view=p-N6-8YAAAAJ:0EnyYjriUFMC",
         "history": [
           {
@@ -86,7 +86,7 @@
       "bibtex": "@article{Picard_2024,\n  title={Target repositioning using multi-layer networks and machine learning: The case of prostate cancer},\n  volume={24},\n  ISSN={2001-0370},\n  url={http://dx.doi.org/10.1016/j.csbj.2024.06.012},\n  DOI={10.1016/j.csbj.2024.06.012},\n  journal={Computational and Structural Biotechnology Journal},\n  publisher={American Association for the Advancement of Science (AAAS)},\n  author={Picard, Milan and Scott-Boyer, Marie-Pier and Bodein, Antoine and Leclercq, Mickaël and Prunier, Julien and Périn, Olivier and Droit, Arnaud},\n  year={2024},\n  month=June,\n  pages={464–475}\n}",
       "scholar": {
         "pubid": "Se3iqnhoufwC",
-        "cites": 6,
+        "cites": 7,
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=p-N6-8YAAAAJ&citation_for_view=p-N6-8YAAAAJ:Se3iqnhoufwC",
         "history": [
           {
@@ -145,7 +145,7 @@
       "bibtex": "@article{Bergum_2024,\n  title={SOS genes are rapidly induced while translesion synthesis polymerase activity is temporally regulated},\n  volume={15},\n  ISSN={1664-302X},\n  url={http://dx.doi.org/10.3389/fmicb.2024.1373344},\n  DOI={10.3389/fmicb.2024.1373344},\n  journal={Frontiers in Microbiology},\n  publisher={Frontiers Media SA},\n  author={Bergum, Olaug Elisabeth Torheim and Singleton, Amanda Holstad and Røst, Lisa Marie and Bodein, Antoine and Scott-Boyer, Marie-Pier and Rye, Morten Beck and Droit, Arnaud and Bruheim, Per and Otterlei, Marit},\n  year={2024},\n  month=Mar\n}",
       "scholar": {
         "pubid": "_FxGoFyzp5QC",
-        "cites": 11,
+        "cites": 12,
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=p-N6-8YAAAAJ&citation_for_view=p-N6-8YAAAAJ:_FxGoFyzp5QC",
         "history": [
           {
@@ -220,7 +220,7 @@
       "bibtex": "@article{Robin_2022,\n  title={Overview of methods for characterization and visualization of a protein–protein interaction network in a multi-omics integration context},\n  volume={9},\n  ISSN={2296-889X},\n  url={http://dx.doi.org/10.3389/fmolb.2022.962799},\n  DOI={10.3389/fmolb.2022.962799},\n  journal={Frontiers in Molecular Biosciences},\n  publisher={Frontiers Media SA},\n  author={Robin, Vivian and Bodein, Antoine and Scott-Boyer, Marie-Pier and Leclercq, Mickaël and Périn, Olivier and Droit, Arnaud},\n  year={2022},\n  month=Sept\n}",
       "scholar": {
         "pubid": "Y0pCki6q_DkC",
-        "cites": 21,
+        "cites": 22,
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=p-N6-8YAAAAJ&citation_for_view=p-N6-8YAAAAJ:Y0pCki6q_DkC",
         "history": [
           {
@@ -286,7 +286,7 @@
       "bibtex": "@article{Bodein_2021,\n  title={Interpretation of network-based integration from multi-omics longitudinal data},\n  volume={50},\n  ISSN={1362-4962},\n  url={http://dx.doi.org/10.1093/nar/gkab1200},\n  DOI={10.1093/nar/gkab1200},\n  number={5},\n  journal={Nucleic Acids Research},\n  publisher={Oxford University Press (OUP)},\n  author={Bodein, Antoine and Scott-Boyer, Marie-Pier and Perin, Olivier and Lê Cao, Kim-Anh and Droit, Arnaud},\n  year={2021},\n  month=Dec,\n  pages={e27–e27}\n}",
       "scholar": {
         "pubid": "qjMakFHDy7sC",
-        "cites": 112,
+        "cites": 117,
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=p-N6-8YAAAAJ&citation_for_view=p-N6-8YAAAAJ:qjMakFHDy7sC",
         "history": [
           {
@@ -323,7 +323,7 @@
       "bibtex": "@article{Bodein_2021,\n  title={timeOmics: an R package for longitudinal multi-omics data integration},\n  volume={38},\n  ISSN={1367-4811},\n  url={http://dx.doi.org/10.1093/bioinformatics/btab664},\n  DOI={10.1093/bioinformatics/btab664},\n  number={2},\n  journal={Bioinformatics},\n  publisher={Oxford University Press (OUP)},\n  author={Bodein, Antoine and Scott-Boyer, Marie-Pier and Perin, Olivier and Lê Cao, Kim-Anh and Droit, Arnaud},\n  editor={Wren, Jonathan},\n  year={2021},\n  month=Sept,\n  pages={577–579}\n}",
       "scholar": {
         "pubid": "zYLM7Y9cAGgC",
-        "cites": 57,
+        "cites": 58,
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=p-N6-8YAAAAJ&citation_for_view=p-N6-8YAAAAJ:zYLM7Y9cAGgC",
         "history": [
           {
@@ -356,7 +356,7 @@
       "bibtex": "@article{Picard_2021,\n  title={Integration strategies of multi-omics data for machine learning analysis},\n  volume={19},\n  ISSN={2001-0370},\n  url={http://dx.doi.org/10.1016/j.csbj.2021.06.030},\n  DOI={10.1016/j.csbj.2021.06.030},\n  journal={Computational and Structural Biotechnology Journal},\n  publisher={American Association for the Advancement of Science (AAAS)},\n  author={Picard, Milan and Scott-Boyer, Marie-Pier and Bodein, Antoine and Périn, Olivier and Droit, Arnaud},\n  year={2021},\n  month=Jan,\n  pages={3735–3746}\n}",
       "scholar": {
         "pubid": "UeHWp8X0CEIC",
-        "cites": 857,
+        "cites": 919,
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=p-N6-8YAAAAJ&citation_for_view=p-N6-8YAAAAJ:UeHWp8X0CEIC",
         "history": [
           {
@@ -385,6 +385,12 @@
           }
         ]
       }
+    },
+    "10.18129/b9.bioc.netomics": {
+      "doi": "10.18129/b9.bioc.netomics",
+      "title": null,
+      "abstract": null,
+      "bibtex": "@misc{netOmics_2021,\n  doi = {10.18129/B9.BIOC.NETOMICS},\n  url = {https://bioconductor.org/packages/netOmics},\n  author = {{Antoine Bodein}},\n  title = {netOmics},\n  publisher = {Bioconductor},\n  year = {2021}\n}"
     },
     "10.1021/acs.est.0c01920": {
       "doi": "10.1021/acs.est.0c01920",
@@ -430,7 +436,7 @@
       "bibtex": "@article{Bodein_2019,\n  title={A Generic Multivariate Framework for the Integration of Microbiome Longitudinal Studies With Other Data Types},\n  volume={10},\n  ISSN={1664-8021},\n  url={http://dx.doi.org/10.3389/fgene.2019.00963},\n  DOI={10.3389/fgene.2019.00963},\n  journal={Frontiers in Genetics},\n  publisher={Frontiers Media SA},\n  author={Bodein, Antoine and Chapleur, Olivier and Droit, Arnaud and Lê Cao, Kim-Anh},\n  year={2019},\n  month=Nov\n}",
       "scholar": {
         "pubid": "u-x6o8ySG0sC",
-        "cites": 78,
+        "cites": 81,
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=p-N6-8YAAAAJ&citation_for_view=p-N6-8YAAAAJ:u-x6o8ySG0sC",
         "history": [
           {
@@ -467,12 +473,6 @@
           }
         ]
       }
-    },
-    "10.18129/b9.bioc.netomics": {
-      "doi": "10.18129/b9.bioc.netomics",
-      "title": null,
-      "abstract": null,
-      "bibtex": "@misc{netOmics_2021,\n  doi = {10.18129/B9.BIOC.NETOMICS},\n  url = {https://bioconductor.org/packages/netOmics},\n  author = {{Antoine Bodein}},\n  title = {netOmics},\n  publisher = {Bioconductor},\n  year = {2021}\n}"
     },
     "10.18129/b9.bioc.timeomics": {
       "doi": "10.18129/b9.bioc.timeomics",
