@@ -307,8 +307,12 @@ body { background: var(--ui-sky) no-repeat, var(--ui-bg); }
 
 /* Navigation : pilule segmentée, onglet actif en carte blanche. */
 @media (min-width: 992px) {
-  .navbar .navbar-nav { background: var(--ui-fill); border-radius: 999px; padding: 3px; gap: 2px; }
-  .navbar .nav-link.active { background: var(--ui-card); color: var(--ui-accent) !important; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08); }
+  .navbar .navbar-nav { align-items: center; gap: 2px; padding: 4px; border-radius: 999px;
+    background: var(--ui-fill); box-shadow: inset 0 0 0 1px var(--ui-sep); }
+  .navbar .navbar-nav > .nav-item { padding: 0 !important; }
+  .navbar .navbar-nav .nav-link { display: flex; align-items: center; height: 32px; min-height: 0; padding: 0 0.9rem !important; }
+  .navbar .nav-link.active { background: var(--ui-card); color: var(--ui-accent) !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06), 0 0 0 0.5px var(--ui-sep); }
 }
 
 /* Indicateurs : micro-étiquette, grand chiffre fin. */
