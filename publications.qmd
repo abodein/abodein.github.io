@@ -73,7 +73,16 @@ plot_ly(
 ::::::
 
 ::: pub-section
-### Scientific papers
+### Timeline
+
+[Paper]{.pub-legend .t-paper} [R package]{.pub-legend .t-pkg} [Talk]{.pub-legend .t-talk} [Poster]{.pub-legend .t-poster}
+
+#### 2026
+
+-   [Poster · Mar. 2026]{.pub-type .t-poster}\
+    *Informatique quantique pour l'analyse des réseaux biologiques : fondements, algorithmes pour la prédiction de la toxicité*\
+    V. Bransolle, [**A. Bodein**]{.underline}, A. Mathieu, A. Droit\
+    *Presented to : Journée de l'Axe Endo-néphrologie, Québec, Canada*
 
 #### 2025
 
@@ -83,6 +92,15 @@ plot_ly(
 
 -   *Improving drug repositioning with negative data labeling using large language models*\
     M. Picard, M. Leclercq, [**A. Bodein**]{.underline}, M.P. Scott-Boyer, O. Perin, A. Droit <br> Journal of Cheminformatics, <https://doi.org/10.1186/s13321-025-00962-0>
+
+-   [Poster · May 2025]{.pub-type .t-poster}\
+    *Prediction of Drug-Induced Liver Toxicity through Topological Motif Analysis in Protein Networks* D. Benyakhlaf, [**A. Bodein**]{.underline}, A. Droit\
+    *Presented to : Journées de la Recherche du CHU de Québec, Québec, Canada*
+
+-   [Poster · Mar. 2025]{.pub-type .t-poster}\
+    *Amélioration du repositionnement de médicaments avec l'étiquetage de données négatives grâce aux grands modèles de langage*\
+    M. Picard, M. Leclercq, [**A. Bodein**]{.underline}, M.P. Scott-Boyer, O. Perin, A. Droit\
+    *Presented to : Journée de l'Axe Endo-néphrologie, Québec, Canada*
 
 #### 2024
 
@@ -110,6 +128,11 @@ plot_ly(
 -   *Decoding Epidermis Reconstruction through Time-course Multi-omics Data Integration*\
     E. Bou Samra, C. Tacheau, M.P. Scott-Boyer, [**A. Bodein**]{.underline}, A. Foucher, K. Abed, V. Segaud, F. Thillou, N. Boyera, N. Misra, A. Droit, O. Perin, N. Cavusoglu <br> IFSCC Magazine, Volume 25(5), Winner of the Basic Research Award
 
+-   [Poster · Aug. 2023]{.pub-type .t-poster}\
+    *Tissue-specific network analysis to predict the hepatotoxicity of compounds*\
+    M.P. Scott-Boyer, [**A. Bodein**]{.underline}, R. Grall, B. Ambroise, A. Riu, O. Perin, A. Droit\
+    *Presented to : 12^th^ World Congress on Alternatives and Animal Use in the Life Sciences, Niagara Falls, Canada*
+
 #### 2022
 
 -   *Overview of methods for characterization and visualization of a protein-protein interaction network in a multi-omics integration context*\
@@ -129,6 +152,11 @@ plot_ly(
 -   *Integration strategies of multi-omics data for machine learning analysis*\
     M. Picard, M.P. Scott-Boyer, [**A. Bodein**]{.underline}, O. Perin, A. Droit <br> Computational and Structural Biotechnology Journal, <https://doi.org/10.1016/j.csbj.2021.06.030>
 
+-   [R package]{.pub-type .t-pkg}\
+    *netOmics*\
+    [**A. Bodein**]{.underline} , M.P. Scott-Boyer, O. Perin, K-A. Lê Cao, A. Droit\
+    BioConductor (2021) [doi.org/10.18129/B9.bioc.netOmics](https://doi.org/10.18129/B9.bioc.netOmics)
+
 #### 2020
 
 -   *Adipose tissue transcriptome is related to pollutant exposure in polar bear mother-cub pairs from Svalbard, Norway*\
@@ -138,59 +166,34 @@ plot_ly(
 
 -   *A generic multivariate framework for the integration of microbiome longitudinal studies with other data types*\
     [**A. Bodein**]{.underline}, O. Chapleur, A. Droit, K-A. Lê Cao <br> Frontiers in Genetics, <https://doi.org/10.3389/fgene.2019.00963>
-:::
 
-::::: dash-bottom
-::: pkg-section
-### R Packages
-
--   netOmics [*2021*]{.cvdate}\
-    [**A. Bodein**]{.underline} , M.P. Scott-Boyer, O. Perin, K-A. Lê Cao, A. Droit\
-    BioConductor (2021) [doi.org/10.18129/B9.bioc.netOmics](https://doi.org/10.18129/B9.bioc.netOmics)
-
--   timeOmics [*2019*]{.cvdate}\
+-   [R package]{.pub-type .t-pkg}\
+    *timeOmics*\
     [**A. Bodein**]{.underline} , O. Chapleur, A. Droit, K-A. Lê Cao BioConductor (2019) [doi.org/10.18129/B9.bioc.timeOmics](https://doi.org/10.18129/B9.bioc.timeOmics)
-:::
 
-------------------------------------------------------------------------
+-   [Talk]{.pub-type .t-talk}\
+    *Integration of Microbiome and Multi-Omics Longitudinal Data*\
+    [**A. Bodein**]{.underline} , O. Chapleur, A. Droit, K-A. Lê Cao Presented to : 3^rd^ Workshop in Statistical Algorithms Challenges in Microbiome Data Analysis, New-York, USA
 
-::: conf-section
-### Talks
-
--   Integration of Microbiome and Multi-Omics Longitudinal Data <br> [**A. Bodein**]{.underline} , O. Chapleur, A. Droit, K-A. Lê Cao [*2019*]{.cvdate} Presented to : 3\textsuperscript{rd} Workshop in Statistical Algorithms Challenges in Microbiome Data Analysis, New-York, USA
-
-------------------------------------------------------------------------
-
-### Posters
-
--   *Informatique quantique pour l'analyse des réseaux biologiques : fondements, algorithmes pour la prédiction de la toxicité* [*Mar. 2026*]{.cvdate}\
-    V. Bransolle, [**A. Bodein**]{.underline}, A. Mathieu, A. Droit\
-    *Presented to : Journée de l'Axe Endo-néphrologie, Québec, Canada*
-
--   *Prediction of Drug-Induced Liver Toxicity through Topological Motif Analysis in Protein Networks* [*May 2025*]{.cvdate} D. Benyakhlaf, [**A. Bodein**]{.underline}, A. Droit\
-    *Presented to : Journées de la Recherche du CHU de Québec, Québec, Canada*
-
--   *Amélioration du repositionnement de médicaments avec l'étiquetage de données négatives grâce aux grands modèles de langage* [*Mar. 2025*]{.cvdate}\
-    M. Picard, M. Leclercq, [**A. Bodein**]{.underline}, M.P. Scott-Boyer, O. Perin, A. Droit\
-    *Presented to : Journée de l'Axe Endo-néphrologie, Québec, Canada*
-
--   *Tissue-specific network analysis to predict the hepatotoxicity of compounds* [*Aug. 2023*]{.cvdate}\
-    M.P. Scott-Boyer, [**A. Bodein**]{.underline}, R. Grall, B. Ambroise, A. Riu, O. Perin, A. Droit\
-    *Presented to : 12^th^ World Congress on Alternatives and Animal Use in the Life Sciences, Niagara Falls, Canada*
-
--   *A framework to integrate multi-omics longitudinal dataset* [*Sept. 2019*]{.cvdate}\
+-   [Poster · Sept. 2019]{.pub-type .t-poster}\
+    *A framework to integrate multi-omics longitudinal dataset*\
     M.P. Scott-Boyer, [**A. Bodein**]{.underline}, K-A. Lê Cao, O. Perin, A. Droit\
     *Presented to : EMBO\|EMBL - Multiomics to Mechanisms – Challenges in Data Integration, Heidelberg, Germany*
 
--   *Integration of Microbiome and Multi-Omics Longitudinal Data* [*May 2019*]{.cvdate}\
+-   [Poster · May 2019]{.pub-type .t-poster}\
+    *Integration of Microbiome and Multi-Omics Longitudinal Data*\
     [**A. Bodein**]{.underline}, O. Chapleur, A. Droit, K-A. Lê Cao\
     *Presented to : Journées de la Recherche du CHU de Québec, Québec, Canada*
 
--   *WHORMSS® : Taxonomic and functional exploration from metagenome shotgun sequencing* [*July 2017*]{.cvdate}\
+#### 2017
+
+-   [Poster · July 2017]{.pub-type .t-poster}\
+    *WHORMSS® : Taxonomic and functional exploration from metagenome shotgun sequencing*\
     Y. Laurent, J. Denonfoux, [**A. Bodein**]{.underline}, S. Ferreira\
     *Presented to : Journées Ouvertes en Biologie, Informatique et Mathématiques (JOBIM), Lille, France*
+
 :::
-:::::
+
 
 ```{r pub_details, echo=FALSE, results='asis'}
 # Résumés, citations par article et BibTeX, lus par publications.js.

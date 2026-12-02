@@ -142,7 +142,7 @@
   }
 
   // --- Branchement sur les cartes -----------------------------------------
-  document.querySelectorAll(".pub-section li, .pkg-section li").forEach(li => {
+  document.querySelectorAll(".pub-section li").forEach(li => {
     const link = li.querySelector('a[href*="doi.org/"]');
     if (!link) return;
     const doi = decodeURIComponent(link.getAttribute("href"))

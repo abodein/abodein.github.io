@@ -6978,13 +6978,13 @@ text-transform: uppercase; letter-spacing: 0.06em; }
 .sidebar nav[role="doc-toc"] ul > li > a.active { color: var(--ui-accent); border-left-color: var(--ui-accent); font-weight: 600; }
 
 .cv-entry, .cv-pub p, .cv-skill ul:not(ul ul), .cv-other ul:not(ul ul),
-.pub-section li, .pkg-section li, .conf-section li, .kpi, .dash-chart {
+.pub-section li, .kpi, .dash-chart {
 background: var(--ui-card);
 border-radius: var(--ui-r);
 box-shadow: var(--ui-shadow);
 border: 1px solid transparent;
 }
-body.quarto-dark :is(.cv-entry, .pub-section li, .pkg-section li, .conf-section li, .kpi, .dash-chart) { border-color: var(--ui-sep); }
+body.quarto-dark :is(.cv-entry, .pub-section li, .kpi, .dash-chart) { border-color: var(--ui-sep); }
 
 .quarto-about-jolla .about-image { border: none; box-shadow: var(--ui-shadow-up); }
 .quarto-about-jolla .about-links { gap: 0.5rem; }
@@ -7035,29 +7035,63 @@ letter-spacing: -0.03em; line-height: 1; color: var(--ui-label); font-variant-nu
 border-radius: 999px; background: var(--ui-fill); color: var(--ui-accent) !important; font-size: 0.9rem; font-weight: 500; }
 .pub-btn-link:hover { text-decoration: none; filter: brightness(0.97); }
 
-.pub-section ul, .pkg-section ul, .conf-section ul {
+.pub-section ul {
 list-style: none; padding-left: 0; margin: 0 0 0.5rem;
 display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); gap: 14px;
 }
-.pub-section li, .pkg-section li, .conf-section li {
+.pub-section li {
 padding: 1rem 1.2rem; margin: 0; font-size: 0.92rem; line-height: 1.45; overflow-wrap: anywhere;
 transition: box-shadow 0.2s ease;
 }
 .pub-section li em:first-child, .pub-section li > p > em:first-child { font-style: normal; font-weight: 600; font-size: 1rem; color: var(--ui-label); }
-.pub-section li:hover, .pkg-section li:hover, .conf-section li:hover { box-shadow: var(--ui-shadow-up); }
-@media (prefers-reduced-motion: reduce) { .pub-section li, .pkg-section li, .conf-section li { transition: none; } }
-.pub-section > h3, .pkg-section > h3, .conf-section > h3 { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.015em; margin: 0 0 0.5rem; }
+.pub-section li:hover { box-shadow: var(--ui-shadow-up); }
+@media (prefers-reduced-motion: reduce) { .pub-section li { transition: none; } }
+.pub-section > h3 { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.015em; margin: 0 0 0.5rem; }
+
+.pub-section > section.level4 {
+position: relative; display: grid; grid-template-columns: 104px minmax(0, 1fr);
+padding-bottom: 2rem;
+}
+.pub-section > section.level4::before { 
+content: ""; position: absolute; left: 7px; top: 0; bottom: 0; width: 2px;
+background: color-mix(in srgb, var(--ui-accent) 35%, transparent);
+}
+.pub-section > section.level4:first-of-type::before { top: 1.3rem; }
+.pub-section > section.level4:last-of-type::before { bottom: auto; height: 1.3rem; }
 .pub-section h4 {
-font-size: 0.8rem; font-weight: 600; color: var(--ui-label-2) !important;
-text-transform: uppercase; letter-spacing: 0.06em; margin: 1.8rem 0 0.6rem 0.2rem;
+position: sticky; top: 76px; align-self: start; z-index: 1;
+margin: 0.55rem 0 0; padding-left: 30px;
+font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; font-variant-numeric: tabular-nums;
+color: var(--ui-label) !important;
+}
+.pub-section h4::before { 
+content: ""; position: absolute; left: 0; top: 50%; width: 16px; height: 16px; margin-top: -8px;
+border-radius: 50%; background: var(--ui-bg); border: 4px solid var(--ui-accent);
 }
 .pub-section h4 .anchor { display: none !important; }
+.pub-section > section.level4 > ul { margin: 0; }
+@media (max-width: 767.98px) {
+.pub-section > section.level4 { grid-template-columns: 1fr; row-gap: 0.7rem; }
+.pub-section h4 { position: relative; top: 0; }
+.pub-section > section.level4 > ul { padding-left: 30px; }
+}
 
-.dash-bottom { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2.5rem; margin-top: 3rem; }
-@media (max-width: 991.98px) { .dash-bottom { grid-template-columns: 1fr; } }
-.dash-bottom .pkg-section ul { grid-template-columns: 1fr; }
-.conf-section h3:not(:first-child) { margin-top: 2rem; }
-.dash-bottom hr { display: none; }
+.pub-section { --t-dot: var(--ui-accent); }
+.t-pkg { --t-dot: var(--adlab-accent-1); --t-bg: var(--adlab-accent-1-bg); }
+.t-talk { --t-dot: var(--adlab-accent-2); --t-bg: var(--adlab-accent-2-bg); }
+.t-poster { --t-dot: var(--adlab-accent-5); --t-bg: var(--adlab-accent-5-bg); }
+.t-paper { --t-dot: var(--ui-accent); --t-bg: var(--ui-card); }
+.pub-section li:has(.t-pkg) { background: var(--adlab-accent-1-bg); }
+.pub-section li:has(.t-talk) { background: var(--adlab-accent-2-bg); }
+.pub-section li:has(.t-poster) { background: var(--adlab-accent-5-bg); }
+.pub-type, .pub-legend {
+display: inline-flex; align-items: center; gap: 0.4rem;
+font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ui-label-2);
+}
+.pub-type::before, .pub-legend::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--t-dot); }
+.pub-type + br + em { font-style: normal; font-weight: 600; font-size: 1rem; color: var(--ui-label); }
+.pub-section > p:has(.pub-legend) { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.2rem; }
+.pub-legend { background: var(--t-bg); border: 1px solid var(--ui-sep); border-radius: 999px; padding: 0.25rem 0.75rem; }
 
 .pub-card { cursor: pointer; }
 .pub-card > p { margin-bottom: 0; }
@@ -7232,26 +7266,43 @@ body { background: #fff; }
 <p><span class="kpi-label">Citations per year</span></p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="htmlwidget-51eb7c5b918459a8759f" style="width:100%;height:251px;" class="plotly html-widget"></div>
-<script type="application/json" data-for="htmlwidget-51eb7c5b918459a8759f">{"x":{"visdat":{"b03a25253c84":["function () ","plotlyVisDat"]},"cur_data":"b03a25253c84","attrs":{"b03a25253c84":{"x":{},"y":{},"marker":{"color":"#1A468F"},"hoverinfo":"text","textposition":"none","text":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"height":260,"margin":{"b":30,"l":40,"t":10,"r":10},"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)","xaxis":{"domain":[0,1],"automargin":true,"title":"","tickmode":"array","tickvals":[2020,2021,2022,2023,2024,2025,2026],"tickangle":0,"tickfont":{"size":10},"fixedrange":true},"yaxis":{"domain":[0,1],"automargin":true,"title":"","fixedrange":true},"bargap":0.34999999999999998,"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":[2020,2021,2022,2023,2024,2025,2026],"y":[6,28,123,179,241,340,337],"marker":{"color":"#1A468F","line":{"color":"rgba(31,119,180,1)"}},"hoverinfo":["text","text","text","text","text","text","text"],"textposition":["none","none","none","none","none","none","none"],"text":["2020: 6 citations","2021: 28 citations","2022: 123 citations","2023: 179 citations","2024: 241 citations","2025: 340 citations","2026: 337 citations"],"type":"bar","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<div id="htmlwidget-543075a7d228947dd1c5" style="width:100%;height:251px;" class="plotly html-widget"></div>
+<script type="application/json" data-for="htmlwidget-543075a7d228947dd1c5">{"x":{"visdat":{"7bf25654287e":["function () ","plotlyVisDat"]},"cur_data":"7bf25654287e","attrs":{"7bf25654287e":{"x":{},"y":{},"marker":{"color":"#1A468F"},"hoverinfo":"text","textposition":"none","text":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"height":260,"margin":{"b":30,"l":40,"t":10,"r":10},"paper_bgcolor":"rgba(0,0,0,0)","plot_bgcolor":"rgba(0,0,0,0)","xaxis":{"domain":[0,1],"automargin":true,"title":"","tickmode":"array","tickvals":[2020,2021,2022,2023,2024,2025,2026],"tickangle":0,"tickfont":{"size":10},"fixedrange":true},"yaxis":{"domain":[0,1],"automargin":true,"title":"","fixedrange":true},"bargap":0.34999999999999998,"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"data":[{"x":[2020,2021,2022,2023,2024,2025,2026],"y":[6,28,123,179,241,340,337],"marker":{"color":"#1A468F","line":{"color":"rgba(31,119,180,1)"}},"hoverinfo":["text","text","text","text","text","text","text"],"textposition":["none","none","none","none","none","none","none"],"text":["2020: 6 citations","2021: 28 citations","2022: 123 citations","2023: 179 citations","2024: 241 citations","2025: 340 citations","2026: 337 citations"],"type":"bar","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 </div>
 </div>
-<section id="scientific-papers" class="level3 pub-section">
-<h3 class="anchored" data-anchor-id="scientific-papers">Scientific papers</h3>
+<section id="timeline" class="level3 pub-section">
+<h3 class="anchored" data-anchor-id="timeline">Timeline</h3>
+<p><span class="pub-legend t-paper">Paper</span> <span class="pub-legend t-pkg">R package</span> <span class="pub-legend t-talk">Talk</span> <span class="pub-legend t-poster">Poster</span></p>
 <section id="section" class="level4">
-<h4 class="anchored" data-anchor-id="section">2025</h4>
+<h4 class="anchored" data-anchor-id="section">2026</h4>
+<ul>
+<li><span class="pub-type t-poster">Poster · Mar. 2026</span><br>
+<em>Informatique quantique pour l’analyse des réseaux biologiques : fondements, algorithmes pour la prédiction de la toxicité</em><br>
+V. Bransolle, <u><strong>A. Bodein</strong></u>, A. Mathieu, A. Droit<br>
+<em>Presented to : Journée de l’Axe Endo-néphrologie, Québec, Canada</em></li>
+</ul>
+</section>
+<section id="section-1" class="level4">
+<h4 class="anchored" data-anchor-id="section-1">2025</h4>
 <ul>
 <li><p><em>A systematic benchmark of integrative strategies for microbiome-metabolome data</em><br>
 L. Mangnier<span class="math inline">\(^\star\)</span>, <u><strong>A. Bodein</strong></u><span class="math inline">\(^\star\)</span>, M. Mariaz, A. Mathieu, M.P. Scott-Boyer, N. Vashist, M.S. Bramble, A. Droit <br><br>
 Communications Biology, <a href="https://doi.org/10.1038/s42003-025-08515-9" class="uri">https://doi.org/10.1038/s42003-025-08515-9</a></p></li>
 <li><p><em>Improving drug repositioning with negative data labeling using large language models</em><br>
 M. Picard, M. Leclercq, <u><strong>A. Bodein</strong></u>, M.P. Scott-Boyer, O. Perin, A. Droit <br> Journal of Cheminformatics, <a href="https://doi.org/10.1186/s13321-025-00962-0" class="uri">https://doi.org/10.1186/s13321-025-00962-0</a></p></li>
+<li><p><span class="pub-type t-poster">Poster · May 2025</span><br>
+<em>Prediction of Drug-Induced Liver Toxicity through Topological Motif Analysis in Protein Networks</em> D. Benyakhlaf, <u><strong>A. Bodein</strong></u>, A. Droit<br>
+<em>Presented to : Journées de la Recherche du CHU de Québec, Québec, Canada</em></p></li>
+<li><p><span class="pub-type t-poster">Poster · Mar. 2025</span><br>
+<em>Amélioration du repositionnement de médicaments avec l’étiquetage de données négatives grâce aux grands modèles de langage</em><br>
+M. Picard, M. Leclercq, <u><strong>A. Bodein</strong></u>, M.P. Scott-Boyer, O. Perin, A. Droit<br>
+<em>Presented to : Journée de l’Axe Endo-néphrologie, Québec, Canada</em></p></li>
 </ul>
 </section>
-<section id="section-1" class="level4">
-<h4 class="anchored" data-anchor-id="section-1">2024</h4>
+<section id="section-2" class="level4">
+<h4 class="anchored" data-anchor-id="section-2">2024</h4>
 <ul>
 <li><p><em>Target repositioning using multi-layer networks and machine learning: the case of prostate cancer</em><br>
 M. Picard, M.P. Scott-Boyer, <u><strong>A. Bodein</strong></u>, M. Leclercq, J. Prunier, O. Perin, A. Droit <br> Computational and Structural Biotechnology Journal, <a href="https://doi.org/10.1016/j.csbj.2024.06.012" class="uri">https://doi.org/10.1016/j.csbj.2024.06.012</a></p></li>
@@ -7263,8 +7314,8 @@ Muselius B., <u><strong>A. Bodein</strong></u>, Roux-Dalvai F., Droit A., Geddes
 O. E. T. Bergum, A. H. Singleton, L. M. Røst, <u><strong>A. Bodein</strong></u>, M.-P. Scott-Boyer, M. B. Rye, A. Droit, P. Bruheim, M. Otterlei <br> Frontiers in Microbiology, <a href="https://doi.org/10.3389/fmicb.2024.1373344" class="uri">https://doi.org/10.3389/fmicb.2024.1373344</a></p></li>
 </ul>
 </section>
-<section id="section-2" class="level4">
-<h4 class="anchored" data-anchor-id="section-2">2023</h4>
+<section id="section-3" class="level4">
+<h4 class="anchored" data-anchor-id="section-3">2023</h4>
 <ul>
 <li><p><em>Multi-Omics Data Integration Reveals Key Variables Contributing to Subgingival Microbiome Dysbiosis-Induced Inflammatory Response in a Hyperglycemic Microenvironment</em><br>
 S. Lafleur<span class="math inline">\(^\star\)</span>, <u><strong>A. Bodein</strong></u><span class="math inline">\(^\star\)</span>, J. M. M. Mutombo, A. Mathieu, C. Joly Beauparlant, X. Minne, F. Chandad, A. Droit, V. P. Houde <br><br>
@@ -7273,10 +7324,14 @@ International Journal of Molecular Sciences, <a href="https://doi.org/10.3390/ij
 A. Mahdavi, M. Leclercq, <u><strong>A. Bodein</strong></u>, C. Gotti, K. Greffard, J.F. Bilodeau, A. Droit, M. Lebel, I. Rudkowska <br> Journal of Functional Foods, <a href="https://doi.org/10.1016/j.jff.2022.105375" class="uri">https://doi.org/10.1016/j.jff.2022.105375</a></p></li>
 <li><p><em>Decoding Epidermis Reconstruction through Time-course Multi-omics Data Integration</em><br>
 E. Bou Samra, C. Tacheau, M.P. Scott-Boyer, <u><strong>A. Bodein</strong></u>, A. Foucher, K. Abed, V. Segaud, F. Thillou, N. Boyera, N. Misra, A. Droit, O. Perin, N. Cavusoglu <br> IFSCC Magazine, Volume 25(5), Winner of the Basic Research Award</p></li>
+<li><p><span class="pub-type t-poster">Poster · Aug. 2023</span><br>
+<em>Tissue-specific network analysis to predict the hepatotoxicity of compounds</em><br>
+M.P. Scott-Boyer, <u><strong>A. Bodein</strong></u>, R. Grall, B. Ambroise, A. Riu, O. Perin, A. Droit<br>
+<em>Presented to : 12<sup>th</sup> World Congress on Alternatives and Animal Use in the Life Sciences, Niagara Falls, Canada</em></p></li>
 </ul>
 </section>
-<section id="section-3" class="level4">
-<h4 class="anchored" data-anchor-id="section-3">2022</h4>
+<section id="section-4" class="level4">
+<h4 class="anchored" data-anchor-id="section-4">2022</h4>
 <ul>
 <li><p><em>Overview of methods for characterization and visualization of a protein-protein interaction network in a multi-omics integration context</em><br>
 V. Robin, <u><strong>A. Bodein</strong></u>, M.P. Scott-Boyer, M. Leclercq, O. Perin, A. Droit <br> Frontiers in Molecular Biosciences, <a href="https://doi.org/10.3389/fmolb.2022.962799" class="uri">https://doi.org/10.3389/fmolb.2022.962799</a></p></li>
@@ -7288,75 +7343,55 @@ E. Doré, C. Joly-Beauparlant, S. Morozumi, A. Mathieu, T. Lévesque, I. Allaeys
 <u><strong>A. Bodein</strong></u>, M.P. Scott-Boyer, O. Perin, K-A. Lê Cao, A. Droit <br> Bioinformatics, <a href="https://doi.org/10.1093/bioinformatics/btab664" class="uri">https://doi.org/10.1093/bioinformatics/btab664</a></p></li>
 </ul>
 </section>
-<section id="section-4" class="level4">
-<h4 class="anchored" data-anchor-id="section-4">2021</h4>
+<section id="section-5" class="level4">
+<h4 class="anchored" data-anchor-id="section-5">2021</h4>
 <ul>
-<li><em>Integration strategies of multi-omics data for machine learning analysis</em><br>
-M. Picard, M.P. Scott-Boyer, <u><strong>A. Bodein</strong></u>, O. Perin, A. Droit <br> Computational and Structural Biotechnology Journal, <a href="https://doi.org/10.1016/j.csbj.2021.06.030" class="uri">https://doi.org/10.1016/j.csbj.2021.06.030</a></li>
+<li><p><em>Integration strategies of multi-omics data for machine learning analysis</em><br>
+M. Picard, M.P. Scott-Boyer, <u><strong>A. Bodein</strong></u>, O. Perin, A. Droit <br> Computational and Structural Biotechnology Journal, <a href="https://doi.org/10.1016/j.csbj.2021.06.030" class="uri">https://doi.org/10.1016/j.csbj.2021.06.030</a></p></li>
+<li><p><span class="pub-type t-pkg">R package</span><br>
+<em>netOmics</em><br>
+<u><strong>A. Bodein</strong></u> , M.P. Scott-Boyer, O. Perin, K-A. Lê Cao, A. Droit<br>
+BioConductor (2021) <a href="https://doi.org/10.18129/B9.bioc.netOmics">doi.org/10.18129/B9.bioc.netOmics</a></p></li>
 </ul>
 </section>
-<section id="section-5" class="level4">
-<h4 class="anchored" data-anchor-id="section-5">2020</h4>
+<section id="section-6" class="level4">
+<h4 class="anchored" data-anchor-id="section-6">2020</h4>
 <ul>
 <li><em>Adipose tissue transcriptome is related to pollutant exposure in polar bear mother-cub pairs from Svalbard, Norway</em><br>
 P. Herst, J. Aars, C. Joly-Beauparlant, <u><strong>A. Bodein</strong></u>, M. Dalvai, D. Gagne, A. Droit, J. Bailey, H. Routti <br> Environmental Science &amp; Technology, <a href="https://doi.org/10.1021/acs.est.0c01920" class="uri">https://doi.org/10.1021/acs.est.0c01920</a></li>
 </ul>
 </section>
-<section id="section-6" class="level4">
-<h4 class="anchored" data-anchor-id="section-6">2019</h4>
+<section id="section-7" class="level4">
+<h4 class="anchored" data-anchor-id="section-7">2019</h4>
 <ul>
-<li><em>A generic multivariate framework for the integration of microbiome longitudinal studies with other data types</em><br>
-<u><strong>A. Bodein</strong></u>, O. Chapleur, A. Droit, K-A. Lê Cao <br> Frontiers in Genetics, <a href="https://doi.org/10.3389/fgene.2019.00963" class="uri">https://doi.org/10.3389/fgene.2019.00963</a></li>
-</ul>
-</section>
-</section>
-<div class="dash-bottom">
-<section id="r-packages" class="level3 pkg-section">
-<h3 class="anchored" data-anchor-id="r-packages">R Packages</h3>
-<ul>
-<li><p>netOmics <span class="cvdate"><em>2021</em></span><br>
-<u><strong>A. Bodein</strong></u> , M.P. Scott-Boyer, O. Perin, K-A. Lê Cao, A. Droit<br>
-BioConductor (2021) <a href="https://doi.org/10.18129/B9.bioc.netOmics">doi.org/10.18129/B9.bioc.netOmics</a></p></li>
-<li><p>timeOmics <span class="cvdate"><em>2019</em></span><br>
+<li><p><em>A generic multivariate framework for the integration of microbiome longitudinal studies with other data types</em><br>
+<u><strong>A. Bodein</strong></u>, O. Chapleur, A. Droit, K-A. Lê Cao <br> Frontiers in Genetics, <a href="https://doi.org/10.3389/fgene.2019.00963" class="uri">https://doi.org/10.3389/fgene.2019.00963</a></p></li>
+<li><p><span class="pub-type t-pkg">R package</span><br>
+<em>timeOmics</em><br>
 <u><strong>A. Bodein</strong></u> , O. Chapleur, A. Droit, K-A. Lê Cao BioConductor (2019) <a href="https://doi.org/10.18129/B9.bioc.timeOmics">doi.org/10.18129/B9.bioc.timeOmics</a></p></li>
-</ul>
-</section>
-<hr>
-<div class="conf-section">
-<section id="talks" class="level3">
-<h3 class="anchored" data-anchor-id="talks">Talks</h3>
-<ul>
-<li>Integration of Microbiome and Multi-Omics Longitudinal Data <br> <u><strong>A. Bodein</strong></u> , O. Chapleur, A. Droit, K-A. Lê Cao <span class="cvdate"><em>2019</em></span> Presented to : 3 Workshop in Statistical Algorithms Challenges in Microbiome Data Analysis, New-York, USA</li>
-</ul>
-<hr>
-</section>
-<section id="posters" class="level3">
-<h3 class="anchored" data-anchor-id="posters">Posters</h3>
-<ul>
-<li><p><em>Informatique quantique pour l’analyse des réseaux biologiques : fondements, algorithmes pour la prédiction de la toxicité</em> <span class="cvdate"><em>Mar. 2026</em></span><br>
-V. Bransolle, <u><strong>A. Bodein</strong></u>, A. Mathieu, A. Droit<br>
-<em>Presented to : Journée de l’Axe Endo-néphrologie, Québec, Canada</em></p></li>
-<li><p><em>Prediction of Drug-Induced Liver Toxicity through Topological Motif Analysis in Protein Networks</em> <span class="cvdate"><em>May 2025</em></span> D. Benyakhlaf, <u><strong>A. Bodein</strong></u>, A. Droit<br>
-<em>Presented to : Journées de la Recherche du CHU de Québec, Québec, Canada</em></p></li>
-<li><p><em>Amélioration du repositionnement de médicaments avec l’étiquetage de données négatives grâce aux grands modèles de langage</em> <span class="cvdate"><em>Mar. 2025</em></span><br>
-M. Picard, M. Leclercq, <u><strong>A. Bodein</strong></u>, M.P. Scott-Boyer, O. Perin, A. Droit<br>
-<em>Presented to : Journée de l’Axe Endo-néphrologie, Québec, Canada</em></p></li>
-<li><p><em>Tissue-specific network analysis to predict the hepatotoxicity of compounds</em> <span class="cvdate"><em>Aug. 2023</em></span><br>
-M.P. Scott-Boyer, <u><strong>A. Bodein</strong></u>, R. Grall, B. Ambroise, A. Riu, O. Perin, A. Droit<br>
-<em>Presented to : 12<sup>th</sup> World Congress on Alternatives and Animal Use in the Life Sciences, Niagara Falls, Canada</em></p></li>
-<li><p><em>A framework to integrate multi-omics longitudinal dataset</em> <span class="cvdate"><em>Sept. 2019</em></span><br>
+<li><p><span class="pub-type t-talk">Talk</span><br>
+<em>Integration of Microbiome and Multi-Omics Longitudinal Data</em><br>
+<u><strong>A. Bodein</strong></u> , O. Chapleur, A. Droit, K-A. Lê Cao Presented to : 3<sup>rd</sup> Workshop in Statistical Algorithms Challenges in Microbiome Data Analysis, New-York, USA</p></li>
+<li><p><span class="pub-type t-poster">Poster · Sept. 2019</span><br>
+<em>A framework to integrate multi-omics longitudinal dataset</em><br>
 M.P. Scott-Boyer, <u><strong>A. Bodein</strong></u>, K-A. Lê Cao, O. Perin, A. Droit<br>
 <em>Presented to : EMBO|EMBL - Multiomics to Mechanisms – Challenges in Data Integration, Heidelberg, Germany</em></p></li>
-<li><p><em>Integration of Microbiome and Multi-Omics Longitudinal Data</em> <span class="cvdate"><em>May 2019</em></span><br>
+<li><p><span class="pub-type t-poster">Poster · May 2019</span><br>
+<em>Integration of Microbiome and Multi-Omics Longitudinal Data</em><br>
 <u><strong>A. Bodein</strong></u>, O. Chapleur, A. Droit, K-A. Lê Cao<br>
 <em>Presented to : Journées de la Recherche du CHU de Québec, Québec, Canada</em></p></li>
-<li><p><em>WHORMSS® : Taxonomic and functional exploration from metagenome shotgun sequencing</em> <span class="cvdate"><em>July 2017</em></span><br>
-Y. Laurent, J. Denonfoux, <u><strong>A. Bodein</strong></u>, S. Ferreira<br>
-<em>Presented to : Journées Ouvertes en Biologie, Informatique et Mathématiques (JOBIM), Lille, France</em></p></li>
 </ul>
 </section>
-</div>
-</div>
+<section id="section-8" class="level4">
+<h4 class="anchored" data-anchor-id="section-8">2017</h4>
+<ul>
+<li><span class="pub-type t-poster">Poster · July 2017</span><br>
+<em>WHORMSS® : Taxonomic and functional exploration from metagenome shotgun sequencing</em><br>
+Y. Laurent, J. Denonfoux, <u><strong>A. Bodein</strong></u>, S. Ferreira<br>
+<em>Presented to : Journées Ouvertes en Biologie, Informatique et Mathématiques (JOBIM), Lille, France</em></li>
+</ul>
+</section>
+</section>
 <script type="application/json" id="pub-data">{
   "updated": "2026-10-09",
   "profile": {
@@ -7986,7 +8021,7 @@ Y. Laurent, J. Denonfoux, <u><strong>A. Bodein</strong></u>, S. Ferreira<br>
   }
 
   // --- Branchement sur les cartes -----------------------------------------
-  document.querySelectorAll(".pub-section li, .pkg-section li").forEach(li => {
+  document.querySelectorAll(".pub-section li").forEach(li => {
     const link = li.querySelector('a[href*="doi.org/"]');
     if (!link) return;
     const doi = decodeURIComponent(link.getAttribute("href"))
