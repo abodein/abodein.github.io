@@ -301,7 +301,7 @@ body.quarto-dark :is(.cv-entry, .pub-section li, .kpi, .dash-chart) { border-col
 /* --- Inspiration « ciel » : fond ciel, chiffres fins, carte d'embarquement --- */
 :root {
   --ui-bg:    #f1f5fc;
-  --ui-sky:   linear-gradient(180deg, #ffffff 0, #f3f7fd 520px, #eaf1fb 1400px);
+  --ui-sky:   linear-gradient(180deg, #ffffff 0, #f7f9fe 420px, #f1f5fc 1000px);  /* finit sur --ui-bg : pas de cassure */
   --ui-pass:  linear-gradient(135deg, #1A468F 0%, #2c66c8 55%, #5d97ec 100%);
   --ui-shadow:    0 1px 2px rgba(26, 70, 143, 0.04), 0 8px 24px rgba(26, 70, 143, 0.06);
   --ui-shadow-up: 0 2px 6px rgba(26, 70, 143, 0.06), 0 16px 36px rgba(26, 70, 143, 0.10);
