@@ -4,8 +4,75 @@
 (function () {
   const src = document.getElementById("pub-data");
   if (!src) return;
-  const pubs = JSON.parse(src.textContent).publications || {};
+  const data = JSON.parse(src.textContent);
+  const pubs = data.publications || {};
   const SVG = "http://www.w3.org/2000/svg";
+
+  // Courbe monotone (Fritsch–Carlson) : lisse sans dépasser les points.
+  function smoothPath(pts) {
+    const n = pts.length;
+    if (n < 2) return "";
+    const d = [], m = [];
+    for (let i = 0; i < n - 1; i++) d.push((pts[i + 1][1] - pts[i][1]) / (pts[i + 1][0] - pts[i][0]));
+    m[0] = d[0]; m[n - 1] = d[n - 2];
+    for (let i = 1; i < n - 1; i++) m[i] = d[i - 1] * d[i] <= 0 ? 0 : (d[i - 1] + d[i]) / 2;
+    for (let i = 0; i < n - 1; i++) {
+      if (d[i] === 0) { m[i] = m[i + 1] = 0; continue; }
+      const a = m[i] / d[i], b = m[i + 1] / d[i], s = a * a + b * b;
+      if (s > 9) { const t = 3 / Math.sqrt(s); m[i] = t * a * d[i]; m[i + 1] = t * b * d[i]; }
+    }
+    let p = `M${pts[0][0]},${pts[0][1]}`;
+    for (let i = 0; i < n - 1; i++) {
+      const [x0, y0] = pts[i], [x1, y1] = pts[i + 1], h = (x1 - x0) / 3;
+      p += ` C${x0 + h},${y0 + m[i] * h} ${x1 - h},${y1 - m[i + 1] * h} ${x1},${y1}`;
+    }
+    return p;
+  }
+
+  // Citations par année du profil : aire en dégradé, valeur au-dessus de chaque point.
+  function citesChart(box, history) {
+    const W = Math.max(280, box.clientWidth), H = 230, padX = 22, top = 30, bottom = 28;
+    const max = Math.max(1, ...history.map(h => h.cites)) * 1.08;
+    const step = (W - 2 * padX) / Math.max(1, history.length - 1);
+    const pts = history.map((h, i) => [padX + i * step, top + (H - top - bottom) * (1 - h.cites / max)]);
+    const base = H - bottom, cur = new Date().getFullYear();
+    const partial = history.length > 1 && history[history.length - 1].year === cur;
+    const done = partial ? pts.slice(0, -1) : pts;
+    const line = smoothPath(pts);
+    const s = (tag, attrs, text) => {
+      const e = document.createElementNS(SVG, tag);
+      Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v));
+      if (text != null) e.textContent = text;
+      return e;
+    };
+    const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, class: "cc-svg", role: "img",
+      "aria-label": "Citations per year: " + history.map(h => `${h.year}: ${h.cites}`).join(", ") });
+    const grad = s("linearGradient", { id: "cc-grad", x1: 0, y1: 0, x2: 0, y2: 1 });
+    grad.append(s("stop", { offset: "0%", class: "cc-stop-top" }), s("stop", { offset: "100%", class: "cc-stop-bottom" }));
+    svg.append(s("defs", {}), s("line", { x1: padX, x2: W - padX, y1: base, y2: base, class: "cc-base" }));
+    svg.firstChild.append(grad);
+    svg.append(s("path", { d: `${line} L${pts[pts.length - 1][0]},${base} L${pts[0][0]},${base} Z`, class: "cc-area" }));
+    // Trait plein jusqu'à l'année close, pointillé pour l'année en cours.
+    const clip = s("clipPath", { id: "cc-clip" });
+    clip.append(s("rect", { x: 0, y: 0, width: done[done.length - 1][0], height: H }));
+    svg.firstChild.append(clip);
+    if (partial) svg.append(s("path", { d: line, class: "cc-line cc-line-partial" }));
+    svg.append(s("path", { d: line, class: "cc-line", "clip-path": partial ? "url(#cc-clip)" : "none" }));
+    history.forEach((h, i) => {
+      const [x, y] = pts[i], last = i === history.length - 1;
+      svg.append(s("circle", { cx: x, cy: y, r: last ? 5.5 : 4, class: "cc-dot" + (last ? " cc-dot-last" : "") }));
+      svg.append(s("text", { x, y: y - 11, class: "cc-val" + (last ? " cc-val-last" : "") }, h.cites));
+      svg.append(s("text", { x, y: H - 8, class: "cc-year" }, h.year + (last && partial && step >= 80 ? " · so far" : "")));
+    });
+    box.replaceChildren(svg);
+  }
+  const chartBox = document.getElementById("cites-chart");
+  if (chartBox && data.profile && data.profile.history) {
+    const draw = () => citesChart(chartBox, data.profile.history);
+    draw();
+    let w = chartBox.clientWidth;
+    new ResizeObserver(() => { if (chartBox.clientWidth !== w) { w = chartBox.clientWidth; draw(); } }).observe(chartBox);
+  }
 
   function el(tag, cls, text) {
     const e = document.createElement(tag);

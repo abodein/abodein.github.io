@@ -45,4 +45,4 @@ Un titre qui ne correspond pas à Google Scholar s'affiche dans la sortie du
 script (« pas de correspondance Scholar ») : la carte aura résumé et BibTeX,
 sans citations. Une entrée sans DOI reste une carte simple.
 
-Dépendances R : `scholar`, `jsonlite`, `httr`, `plotly`.
+Dépendances R : `scholar`, `jsonlite`, `httr`.

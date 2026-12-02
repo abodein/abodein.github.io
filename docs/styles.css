@@ -277,13 +277,21 @@ body.quarto-dark :is(.cv-entry, .pub-section li, .kpi, .dash-chart) { border-col
 .bib-code code { color: var(--ui-label); background: none; padding: 0; white-space: inherit; }
 .bib-actions { display: flex; gap: 0.5rem; justify-content: flex-end; margin-top: 1rem; }
 
-/* Plotly : fond transparent, couleurs du thème. */
-.js-plotly-plot .plotly .bg { fill: transparent !important; }
-.js-plotly-plot .plotly :is(.xtick, .ytick) text { fill: var(--ui-label-2) !important; font-family: var(--ui-font) !important; }
-.js-plotly-plot .plotly .gridlayer path, .js-plotly-plot .plotly .zerolinelayer path { stroke: var(--ui-sep) !important; }
-.js-plotly-plot .plotly .scatterlayer .js-line { stroke: var(--ui-accent) !important; }
-.js-plotly-plot .plotly .scatterlayer .point { fill: var(--ui-accent) !important; stroke: var(--ui-card) !important; }
-.js-plotly-plot .plotly .scatterlayer .js-fill { fill: color-mix(in srgb, var(--ui-accent) 16%, transparent) !important; fill-opacity: 1 !important; }
+/* Graphique des citations (publications.js) : SVG, couleurs du thème. */
+.cites-chart { min-height: 230px; }
+.cc-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.cc-stop-top { stop-color: var(--ui-accent); stop-opacity: 0.22; }
+.cc-stop-bottom { stop-color: var(--ui-accent); stop-opacity: 0; }
+.cc-area { fill: url(#cc-grad); }
+.cc-base { stroke: var(--ui-sep); stroke-width: 1; }
+.cc-line { fill: none; stroke: var(--ui-accent); stroke-width: 2.5; stroke-linecap: round; }
+.cc-line-partial { stroke-dasharray: 4 5; opacity: 0.7; }
+.cc-dot { fill: var(--ui-card); stroke: var(--ui-accent); stroke-width: 2.5; }
+.cc-dot-last { fill: var(--ui-accent); stroke: var(--ui-card); stroke-width: 3;
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--ui-accent) 45%, transparent)); }
+.cc-val { text-anchor: middle; font-size: 11px; font-weight: 600; fill: var(--ui-label-2); font-variant-numeric: tabular-nums; }
+.cc-val-last { font-size: 13px; fill: var(--ui-accent); }
+.cc-year { text-anchor: middle; font-size: 11px; fill: var(--ui-label-2); font-variant-numeric: tabular-nums; }
 
 /* --- Pied de page ---------------------------------------------------------- */
 .nav-footer { background: transparent !important; border-top: 1px solid var(--ui-sep); color: var(--ui-label-2); font-size: 0.85rem; }
