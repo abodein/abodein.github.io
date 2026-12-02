@@ -281,12 +281,46 @@ body.quarto-dark :is(.cv-entry, .pub-section li, .kpi, .dash-chart) { border-col
 .js-plotly-plot .plotly .bg { fill: transparent !important; }
 .js-plotly-plot .plotly :is(.xtick, .ytick) text { fill: var(--ui-label-2) !important; font-family: var(--ui-font) !important; }
 .js-plotly-plot .plotly .gridlayer path, .js-plotly-plot .plotly .zerolinelayer path { stroke: var(--ui-sep) !important; }
-.js-plotly-plot .plotly .barlayer .point path { fill: var(--ui-accent) !important; }
+.js-plotly-plot .plotly .scatterlayer .js-line { stroke: var(--ui-accent) !important; }
+.js-plotly-plot .plotly .scatterlayer .point { fill: var(--ui-accent) !important; stroke: var(--ui-card) !important; }
+.js-plotly-plot .plotly .scatterlayer .js-fill { fill: color-mix(in srgb, var(--ui-accent) 16%, transparent) !important; fill-opacity: 1 !important; }
 
 /* --- Pied de page ---------------------------------------------------------- */
 .nav-footer { background: transparent !important; border-top: 1px solid var(--ui-sep); color: var(--ui-label-2); font-size: 0.85rem; }
 .nav-footer a { color: var(--ui-label-2); }
 .nav-footer a:hover { color: var(--ui-accent); }
+
+/* --- Inspiration « ciel » : fond ciel, chiffres fins, carte d'embarquement --- */
+:root {
+  --ui-bg:    #f1f5fc;
+  --ui-sky:   linear-gradient(180deg, #ffffff 0, #f3f7fd 520px, #eaf1fb 1400px);
+  --ui-pass:  linear-gradient(135deg, #1A468F 0%, #2c66c8 55%, #5d97ec 100%);
+  --ui-shadow:    0 1px 2px rgba(26, 70, 143, 0.04), 0 8px 24px rgba(26, 70, 143, 0.06);
+  --ui-shadow-up: 0 2px 6px rgba(26, 70, 143, 0.06), 0 16px 36px rgba(26, 70, 143, 0.10);
+  --ui-r: 18px;
+}
+body.quarto-dark {
+  --ui-sky:  linear-gradient(180deg, #0c1018 0, #000000 700px);
+  --ui-pass: linear-gradient(135deg, #15305e 0%, #1e4d9a 60%, #3569b8 100%);
+}
+body { background: var(--ui-sky) no-repeat, var(--ui-bg); }
+
+/* Navigation : pilule segmentée, onglet actif en carte blanche. */
+@media (min-width: 992px) {
+  .navbar .navbar-nav { background: var(--ui-fill); border-radius: 999px; padding: 3px; gap: 2px; }
+  .navbar .nav-link.active { background: var(--ui-card); color: var(--ui-accent) !important; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08); }
+}
+
+/* Indicateurs : micro-étiquette, grand chiffre fin. */
+.kpi-label { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
+.kpi-value { font-weight: 300; font-size: clamp(2.4rem, 4vw, 3.4rem); letter-spacing: -0.035em; }
+.kpi-main { background: var(--ui-pass); border-color: transparent !important; box-shadow: 0 12px 30px rgba(26, 70, 143, 0.28); }
+.kpi-main .kpi-label { color: rgba(255, 255, 255, 0.9); }   /* sur #1A468F : 8.4:1 */
+.kpi-main .kpi-value { color: #ffffff; font-weight: 400; }
+
+/* Timeline : années en chiffres fins, pastille lumineuse. */
+.pub-section h4 { font-weight: 300; font-size: 1.6rem; letter-spacing: -0.02em; margin-top: 0.3rem; }
+.pub-section h4::before { background: var(--ui-card); box-shadow: 0 0 0 5px color-mix(in srgb, var(--ui-accent) 14%, transparent); }
 
 @media print {
   body { background: #fff; }

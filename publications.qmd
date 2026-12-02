@@ -54,18 +54,20 @@ Updated `r d <- as.Date(pub_data$updated); paste(month.name[as.integer(format(d,
 ```{r plot_citations, echo=FALSE, message=FALSE, warning=FALSE}
 library(plotly)
 plot_ly(
-  data = citations, x = ~year, y = ~cites, type = 'bar',
-  marker = list(color = '#1A468F'),
-  hoverinfo = 'text', textposition = 'none',
-  text = ~paste0(year, ": ", cites, " citations"),
+  data = citations, x = ~year, y = ~cites,
+  type = 'scatter', mode = 'lines+markers',
+  line = list(shape = 'spline', smoothing = 0.8, width = 2.5, color = '#1A468F'),
+  marker = list(size = 8, color = '#1A468F', line = list(width = 2, color = '#ffffff')),
+  fill = 'tozeroy', fillcolor = 'rgba(93,159,255,0.14)',
+  hoverinfo = 'text', text = ~paste0(year, ": ", cites, " citations"),
   height = 260
 ) %>%
   layout(
     paper_bgcolor = 'rgba(0,0,0,0)', plot_bgcolor = 'rgba(0,0,0,0)',
-    xaxis = list(title = "", tickmode = "array", tickvals = citations$year, tickangle = 0, tickfont = list(size = 10), fixedrange = TRUE),
+    xaxis = list(title = "", tickmode = "array", tickvals = citations$year, tickangle = 0, tickfont = list(size = 10), showgrid = FALSE, zeroline = FALSE, fixedrange = TRUE),
     yaxis = list(title = "", fixedrange = TRUE),
     margin = list(l = 40, r = 10, t = 10, b = 30),
-    bargap = 0.35
+    showlegend = FALSE
   ) %>%
   config(displayModeBar = FALSE)
 ```
