@@ -7,6 +7,8 @@ Course material I develop and teach, openly available (content under [CC BY 4.0]
 ::::: {.cv-section .cv-edu}
 ## Université Laval
 
+![](logo-ulaval.png){.teach-logo fig-alt="Université Laval logo"}
+
 ::: cv-entry
 **Introduction to Bioinformatics** --- [BIF-7900](https://www.ulaval.ca/etudes/cours/bif-7900-bio-informatique-i) <br> *Graduate course, in French* [*Autumn 2026*]{.cvdate}
 
@@ -26,10 +28,12 @@ Course material is being rebuilt for the Winter 2027 session. Course website and
 :::::
 
 ::::: {.cv-section .cv-edu}
-## Université de Lille
+## Université Catholique de Lille
+
+![](logo-ucl.jpg){.teach-logo fig-alt="Université Catholique de Lille logo"}
 
 ::: cv-entry
-**Artificial Intelligence in Health** <br> *Course, in French* [*Autumn 2026*]{.cvdate}
+**Artificial Intelligence in Health** --- Advances in Biosciences, Seminars I <br> *Master 2 Data Management in Biosciences (18h), in English* [*December 2026*]{.cvdate}
 
 Health and omics data (NGS, RNA-Seq, single-cell, spatial, metagenomics), machine learning, biological networks, databases and enrichment, foundation models and AI agents, ethics and governance.
 Course notes written as an online book, also available as PDF.
@@ -37,5 +41,25 @@ Course notes written as an online book, also available as PDF.
 - {{< fa book >}} [Course book](https://abodein.github.io/IA-SANTE-BOOK/){target=_blank}
 - {{< fa file-pdf >}} [PDF](https://abodein.github.io/IA-SANTE-BOOK/ia-sante.pdf){target=_blank}
 - {{< fa brands github >}} [Source code](https://github.com/abodein/IA-SANTE-BOOK){target=_blank}
+:::
+:::::
+
+::::: {.cv-section .cv-edu}
+## Université Paris Cité
+
+::: cv-entry
+[{{< fa person-digging >}} Under construction]{.pub-badge}
+**Omics Data** --- Master 1 <br> *Master in Bioinformatics, 15h* [*Spring*]{.cvdate}
+
+High-throughput sequencing (NGS), genome assembly, transcriptomics, metagenomics and single-cell analysis, with student oral presentations.
+Course website coming soon.
+:::
+
+::: cv-entry
+[{{< fa person-digging >}} Under construction]{.pub-badge}
+**Multi-Omics Integration** --- Master 2 <br> *Master in Bioinformatics, 15h* [*Autumn*]{.cvdate}
+
+Multi-omics data integration: lectures, hands-on labs in R and analysis of published datasets.
+Course website coming soon.
 :::
 :::::

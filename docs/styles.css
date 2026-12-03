@@ -339,3 +339,6 @@ body { background: var(--ui-sky) no-repeat, var(--ui-bg); }
   .navbar { display: none; }
   .cv-entry, .pub-section li { box-shadow: none; border: 1px solid #ddd; }
 }
+
+/* Teaching: institution logos on a white tile so they stay legible in dark mode */
+.teach-logo { height: 56px; width: auto; background: #fff; padding: 6px 10px; border-radius: 10px; margin: -0.25rem 0 1rem; }

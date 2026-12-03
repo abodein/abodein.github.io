@@ -60,7 +60,7 @@
     "href": "teaching.html#université-laval",
     "title": "Teaching",
     "section": "Université Laval",
-    "text": "Université Laval\n\nIntroduction to Bioinformatics — BIF-7900  Graduate course, in French Autumn 2026\nLinux, R, data manipulation with the tidyverse, data visualization and statistics with R. Each module includes revealjs slides, three hands-on sessions with solutions, a study guide and a formative exercise.\n\n Course website\n Source code\n\n\n\n Under construction Computational Genomics — BIF-4004 / BIF-7004  Undergraduate (BIF-4004) and graduate (BIF-7004) course, in French Winter 2027\nCourse material is being rebuilt for the Winter 2027 session. Course website and source code coming soon."
+    "text": "Université Laval\n\n\nIntroduction to Bioinformatics — BIF-7900  Graduate course, in French Autumn 2026\nLinux, R, data manipulation with the tidyverse, data visualization and statistics with R. Each module includes revealjs slides, three hands-on sessions with solutions, a study guide and a formative exercise.\n\n Course website\n Source code\n\n\n\n Under construction Computational Genomics — BIF-4004 / BIF-7004  Undergraduate (BIF-4004) and graduate (BIF-7004) course, in French Winter 2027\nCourse material is being rebuilt for the Winter 2027 session. Course website and source code coming soon."
   },
   {
     "objectID": "publications.html",
@@ -75,5 +75,19 @@
     "title": "Teaching",
     "section": "Université de Lille",
     "text": "Université de Lille\n\nArtificial Intelligence in Health  Course, in French Autumn 2026\nHealth and omics data (NGS, RNA-Seq, single-cell, spatial, metagenomics), machine learning, biological networks, databases and enrichment, foundation models and AI agents, ethics and governance. Course notes written as an online book, also available as PDF.\n\n Course book\n PDF\n Source code"
+  },
+  {
+    "objectID": "teaching.html#université-catholique-de-lille",
+    "href": "teaching.html#université-catholique-de-lille",
+    "title": "Teaching",
+    "section": "Université Catholique de Lille",
+    "text": "Université Catholique de Lille\n\n\nArtificial Intelligence in Health — Advances in Biosciences, Seminars I  Master 2 Data Management in Biosciences (18h), in English December 2026\nHealth and omics data (NGS, RNA-Seq, single-cell, spatial, metagenomics), machine learning, biological networks, databases and enrichment, foundation models and AI agents, ethics and governance. Course notes written as an online book, also available as PDF.\n\n Course book\n PDF\n Source code"
+  },
+  {
+    "objectID": "teaching.html#université-paris-cité",
+    "href": "teaching.html#université-paris-cité",
+    "title": "Teaching",
+    "section": "Université Paris Cité",
+    "text": "Université Paris Cité\n\n Under construction Omics Data — Master 1  Master in Bioinformatics, 15h Spring\nHigh-throughput sequencing (NGS), genome assembly, transcriptomics, metagenomics and single-cell analysis, with student oral presentations. Course website coming soon.\n\n\n Under construction Multi-Omics Integration — Master 2  Master in Bioinformatics, 15h Autumn\nMulti-omics data integration: lectures, hands-on labs in R and analysis of published datasets. Course website coming soon."
   }
 ]
