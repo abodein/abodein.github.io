@@ -24,3 +24,18 @@ Each module includes revealjs slides, three hands-on sessions with solutions, a 
 Course material is being rebuilt for the Winter 2027 session. Course website and source code coming soon.
 :::
 :::::
+
+::::: {.cv-section .cv-edu}
+## Université de Lille
+
+::: cv-entry
+**Artificial Intelligence in Health** <br> *Course, in French* [*Autumn 2026*]{.cvdate}
+
+Health and omics data (NGS, RNA-Seq, single-cell, spatial, metagenomics), machine learning, biological networks, databases and enrichment, foundation models and AI agents, ethics and governance.
+Course notes written as an online book, also available as PDF.
+
+- {{< fa book >}} [Course book](https://abodein.github.io/IA-SANTE-BOOK/){target=_blank}
+- {{< fa file-pdf >}} [PDF](https://abodein.github.io/IA-SANTE-BOOK/ia-sante.pdf){target=_blank}
+- {{< fa brands github >}} [Source code](https://github.com/abodein/IA-SANTE-BOOK){target=_blank}
+:::
+:::::
