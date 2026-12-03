@@ -340,5 +340,9 @@ body { background: var(--ui-sky) no-repeat, var(--ui-bg); }
   .cv-entry, .pub-section li { box-shadow: none; border: 1px solid #ddd; }
 }
 
-/* Teaching: institution logos on a white tile so they stay legible in dark mode */
-.teach-logo { height: 56px; width: auto; background: #fff; padding: 6px 10px; border-radius: 10px; margin: -0.25rem 0 1rem; }
+/* Teaching: institution logos */
+.teach-logo { height: 60px; width: auto; mix-blend-mode: multiply; } /* multiply drops the JPEG's white box on the light page */
+body.quarto-dark .teach-logo { mix-blend-mode: normal; background: #fff; padding: 6px 10px; border-radius: 10px; } /* black wordmarks need a light tile in dark mode */
+/* logo paragraph sits before the h2 and floats onto the heading's line */
+.cv-section > p:has(> .teach-logo) { float: right; margin: 0 0 0 1rem; line-height: 0; }
+.cv-section > p:has(> .teach-logo) + section > h2 { min-height: 72px; display: flex; align-items: center; margin-top: 0; }

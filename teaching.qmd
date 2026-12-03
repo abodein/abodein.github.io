@@ -5,9 +5,9 @@ title: "Teaching"
 Course material I develop and teach, openly available (content under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 ::::: {.cv-section .cv-edu}
-## Université Laval
-
 ![](logo-ulaval.png){.teach-logo fig-alt="Université Laval logo"}
+
+## Université Laval
 
 ::: cv-entry
 **Introduction to Bioinformatics** --- [BIF-7900](https://www.ulaval.ca/etudes/cours/bif-7900-bio-informatique-i) <br> *Graduate course, in French* [*Autumn 2026*]{.cvdate}
@@ -28,9 +28,9 @@ Course material is being rebuilt for the Winter 2027 session. Course website and
 :::::
 
 ::::: {.cv-section .cv-edu}
-## Université Catholique de Lille
-
 ![](logo-ucl.jpg){.teach-logo fig-alt="Université Catholique de Lille logo"}
+
+## Université Catholique de Lille
 
 ::: cv-entry
 **Artificial Intelligence in Health** --- Advances in Biosciences, Seminars I <br> *Master 2 Data Management in Biosciences (18h), in English* [*December 2026*]{.cvdate}
@@ -45,6 +45,8 @@ Course notes written as an online book, also available as PDF.
 :::::
 
 ::::: {.cv-section .cv-edu}
+![](logo-upc.svg){.teach-logo fig-alt="Université Paris Cité logo"}
+
 ## Université Paris Cité
 
 ::: cv-entry
